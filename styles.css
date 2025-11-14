@@ -1,0 +1,76 @@
+body{
+    background-image: url(hatter2.jpg);
+    background-repeat: no-repeat;
+    font-family: sans-serif;
+}
+
+header{
+    height: 200px;
+    width: 1930px;
+    margin-top: -25px;
+    margin-left: -20px;
+    background-image: linear-gradient(to bottom, purple, pink);
+}
+
+#udvozlo{
+    margin-top: -50px;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+form{
+
+    font-family: sans-serif;
+}
+
+legend{
+    font-weight: bold;
+}
+
+fieldset{
+    border: 3px solid black;
+    
+}
+
+#content{
+    width: 500px;
+    background-color: white;
+    display: grid;
+    place-content: center;
+    height: 625px;
+    margin-right: 2000px;
+    background-color: rgb(255, 210, 218);
+    position: absolute;
+    margin-left: 675px;
+    border-radius: 15%;
+    opacity: 85%;
+}
+
+#logo{
+    height: 250px;
+    width: 300px;
+    margin-top: -240px;
+    margin-left: 750px;
+    position: absolute;
+}
+
+footer{
+    height: 200px;
+    width: 1930px;
+    position: absolute;
+    margin-top: 650px;
+    margin-left: -700px;
+    background-image: linear-gradient(to bottom, purple, pink);
+    border-bottom: 5px solid gray;
+    color: white;
+    text-align: center;
+}
+
+#lablec{
+    margin-top: 40px;
+}
+
+#repulo1{
+    height: 150px;
+    position: absolute;
+}

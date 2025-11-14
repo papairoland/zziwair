@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZIWW travel agency</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!---Szabi-->
+    <header></header>
+    <h1 id="udvozlo">Üdvözöljük a ZIWW travel agency weboldalán. Prémium embereknek, prémium járatok.</h1>
+    <img src="logo.png" id="logo" alt="">
+    <img src="repulo.png" id="repulo1" alt="">
+        <!---Szabi-->
+        <div id="content">
+        <form method="get">
+        <fieldset>
+        <legend>Megrendelő adatai</legend>
+        <label for="vezNev">Vezeték név</label>
+        <input type="text" name="vezNev" id="vezNev" value="" maxlength="20" placeholder="Családi neve: "><br>
+        <label for="vezNev">Kereszt név</label>
+        <input type="text" name="kerNev" id="kerNev" value="" maxlength="20" placeholder="Kereszt neve: "><br>
+        <label for="vezNev">Email cím</label>
+        <input type="text" name="email" id="email" value="" maxlength="100" placeholder="Email címe: "><br>
+        <label for="vezNev">Telefonszám</label>
+        <input type="text" name="telszam" id="telszam" value="" maxlength="11" placeholder="Telefonszáma: "><br>
+        <label for="Fizetesi_mod">Fieztési mód: </label>
+        <input type="radio" id="no" name="Fizetesi_mod" value="utalás">
+        <label for="utalás">Utalás</label>
+        <input type="radio" id="no" name="Fizetesi_mod" value="bankkártya">
+        <label for="bankkártya">Bankkártya</label>
+     </fieldset>
+        <!---------->
+
+        <!---Roli-->
+        <fieldset>
+        <legend>Okmányok</legend>
+        <label for="okmany">Okmány: </label>
+        <label for="utlevel">Útlevél</label>
+        <input type="radio" name="utlevel" id="utlevel">
+        <label for="szemely_ig">Személyi igazolvány</label>
+        <input type="radio" name="szemely_ig" id="szemely_ig"><br>
+        <label for="okmany_azonosito">Okmányazonosító: </label>
+        <input type="text" name="okmany_azonosito" id="okmany_azonosito">
+        </fieldset>
+
+        <fieldset>
+            <legend>Utazás adatai</legend>
+            <label for="indulas">Indulás: </label>
+            <input type="date" name="indulas" id="indulas"><br>
+            <label for="honnan">Honnan? </label>
+            <input type="text" name="honnan" id="honnan"><br>
+            <label for="hova">Hová? </label>
+            <input type="text" name="hova" id="hova"><br>
+            <label for="szeksor">Széksor</label>
+            <select name="szeksor" id="szeksor">
+                <option value="egy_ot">1-5</option>
+                <option value="hat_tiz">6-10</option>
+                <option value="tizenegy_tizenot">11-15</option>
+                <option value="tizenhat_husz">16-20</option>
+                <option value="huszonegy_huszonot">21-25</option>
+                <option value="huszonhattol">26-</option>
+            </select><br>
+            <label for="szolgaltatas">Szolgáltatások: </label>
+            <label for="kabin_kaja">Étkezés</label>
+            <input type="checkbox" name="etkezes" id="etkezes">
+            <label for="priority">Priority</label>
+            <input type="checkbox" name="priority" id="priority">
+            <label for="ablak_mellett">Ablak mellett</label>
+            <input type="checkbox" name="ablak_mellett" id="ablak_mellett">
+            <label for="wifi">WIFI</label>
+            <input type="checkbox" name="wifi" id="wifi">
+            <label for="kezi_poggyasz">Kézi poggyász</label>
+            <input type="checkbox" name="kezi_poggyasz" id="kezi_poggyasz">
+        </fieldset>
+        <!---------->
+    </form>
+    <footer><p id="lablec">Adatkezelési tájékoztató     Cookie-szabályzat     ZIWW Air Modern Slavery Statemen     Website Terms of Use     Regisztráció utazási irodáknak     Belépés utazási irodáknak     ZIWW Air mobilalkalmazás     Iratkozzon fel hírlevelünkre     Karrierlehetőségek</p></footer>
+    </div>
+</body>
+</html> 
